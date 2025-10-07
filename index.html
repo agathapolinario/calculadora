@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--minha caixa principal-->
+    <div class="calculadora">
+        <!--criando a tela da minha calculadora-->
+        <input type="text" id="tela">
+        <!--criando uma caixa para os botoes-->
+        <div class="botoes">
+            <!--criando uma caixa para apenas uma linha-->
+            <div class="linha-botoes">
+                <!-- Botão para limpar a calculadora que ficará vermelho-->
+                <button class="botao-limpar">
+                    C
+                </button>
+                <!--botão para o /-->
+                <button class="operador">
+                    /
+                </button>
+                <!--mesma classe do operador para o *-->
+                <button class="operador">
+                    *
+                </button>
+                <!-- sem a class utilizando um botão para deletar-->
+                <button class="delete">
+                    Del
+                </button>
+            </div>
+            <!--Segunda linha de botões-->
+            <div class="linha-botoes">
+                <!--criando um botão sem class para os números-->
+                <button> 7</button>
+                <button> 8</button>
+                <button> 9</button>
+                <!--utilizando a class para o operador-->
+                <button class="operador">-</button>
+            </div>
+            <!--terceira linha de botões-->
+            <div class="linha-botoes">
+                <!--criando novamente sem class os botões -->
+                <button> 4</button>
+                <button> 5</button>
+                <button>6</button>
+                <!--utilizando as class para  o operador-->
+                <button class="operador">/</button>
+            </div>
+            <!--criando a quarta linha do meu código-->
+            <div class="linha-botoes">
+                <button> 1</button>
+                <button> 2</button>
+                <button>3</button>
+                <!--aqui a cor ficará diferente então teremos uma class diferente-->
+                <button class="botao-igual">=</button>
+            </div>
+            <!--ultima linha da calculadora-->
+            <div class="linha-botoes">
+                <!--criando uma class somente pro botão zero-->
+                <button class="botao-zero">
+                    0
+                </button>
+                <button> .</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

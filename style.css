@@ -1,0 +1,216 @@
+/*importando uma fonte*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*estruturando a paginia,tirando a margin e o espaçamento, e caixas só vão aumentar de acordo com o conteúdo*/
+* {
+    margin: 0%;
+    padding: 0%;
+    /*aumentando a caixa de acordo com oque eu quero*/
+    box-sizing: border-box;
+}
+
+/*no body eu fiz:
+    - gradiente na minha página
+    -mudei a fonte
+    - mudei o alinhamento do meu eixo principal
+    -deixei o eixo no centro
+    - alinhei em baixo
+    */
+body {
+    /*estou fazendo o gradiente da minha página*/
+    background: #7a25b8;
+    background: linear-gradient(90deg, rgba(122, 37, 184, 1) 0%, rgba(13, 11, 11, 1) 66%);
+    /*mudando a fonte*/
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    /*mudadar meu eixo principal*/
+    display: flex;
+    /*deixar o eixo no centro*/
+    justify-content: center;
+    align-items: center;
+    /*alinhar para baixo*/
+    min-height: 100vh;
+}
+
+/*na calculadora eu fiz:
+    -mudando a cor da calculadora
+    -fiz o espaçamento da calculadora
+    - adicionei a borda
+    - mudei o tamanho da calculadora
+    - pus sombras
+    - mudei o alinhamento dos botões
+    - mudei a direção para coluna
+    - mudei o espaçamento entre os itens
+
+*/
+.calculadora {
+    /*mudando a cor da calculadora*/
+    background-color: #f9f1ff;
+    /*espaçamento interno da calculadora*/
+    padding: 25px;
+    /*adicionando a borda*/
+    border-radius: 20px;
+    /*adicionando o tamanho da calculadora*/
+    width: 320px;
+    /*utilizando sombras*/
+    box-shadow: -5px 0px 17px 5px rgba(0, 0, 0, 0.79);
+    /*adicionando o flex para mexer no aliinhamento dos botões*/
+    display: flex;
+    /*mudando a direção para coluna*/
+    flex-direction: column;
+    /*espaçamento entre os itens*/
+    gap: 20px;
+}
+
+/* na tela da calculadora eu fiz:
+- preechimento de 100%
+-mudei o tamanho da fonte
+- coloquei o espaçamento do conteúdo
+- tirando a borda para ficar transparente
+-adicionei borda
+- mudei a cor da tela
+- alinhei texto
+- e coloquei profundidade
+*/
+#tela {
+    /*colocando 100% da tela da calculadora*/
+    width: 100%;
+    /*mudando a altura*/
+    height: 60px;
+    /*mudando o tamnho da fonte*/
+    font-size: 28px;
+    /*espaçamento do conteúdo*/
+    padding: 10px;
+    /*tirando a borda para ficar transparente*/
+    border: none;
+    /*adicionando a borda*/
+    border-radius: 10px;
+    /*mudando a cor da tela*/
+    background-color: azure;
+    /*adicionando a cor*/
+    color: black;
+    /*alinhar o texto*/
+    text-align: right;
+    /*adicionando sombras com profundidade*/
+    box-shadow: inset 0px 2px 19px 9px rgba(41, 40, 40, 0.32)
+}
+
+/*nos botões eu usei:
+    - ativando a flexbilidade dos botões
+    - colocou eles em coluna
+    - adicionou o espaçamento entre os itens
+*/
+
+/*aqui eu fiz:
+    - adicionei a flexibilidade
+    - deixei em coluna
+    - coloquei um espaçamento entre os itens*/
+.botoes {
+    /*ativando flexibilidade dos botões*/
+    display: flex;
+    /*deixando em colona*/
+    flex-direction: column;
+    /*espaçamento entre os itens*/
+    gap: 15px;
+}
+
+/*em cada botão eu utilizei:
+     flexibilade
+     - e espaçamento
+     */
+.linha-botoes {
+    /*adicionando a flexibilidade dos botoes*/
+    display: flex;
+    /*espaçamento entre os itens*/
+    gap: 15px;
+}
+
+/* no botão eu coloque:
+    - espaçamento
+    -mudando o tamanho da fonte
+    - borda transparente
+    - adicionnei borda 
+    -mudei a cor da fonte
+    - coloquei sombras
+    - deixei o botão clicavel
+    - coloquei a transição para o tempo
+    - deixei flexivel
+    */
+button {
+    /*colocando espaçamento entre os botões*/
+    padding: 20px;
+    /*mudando o tamanho da fonte*/
+    font-size: 20px;
+    /*borda transparente*/
+    border: none;
+    /*adicionanando borda*/
+    border-radius: 12px;
+    /*cor de fundo*/
+    background-color: rgba(60, 24, 90, 0.74);
+    /*cor de fonte*/
+    color: rgb(240, 228, 255);
+    /*adicionando sombras*/
+    box-shadow: -6px 0px 22px -1px rgba(0, 0, 0, 0.17);
+    /*deixar o botão clicavel*/
+    cursor: pointer;
+    /*transição para tempo*/
+    transition: all 0.2s ease;
+    /*deixando flexivel*/
+    flex: 1;
+    ;
+}
+
+/*nessa caixa eu fiz
+    - mudei cor e deixei para cima*/
+button:hover {
+    /*quando passar o mouse mudar de cor*/
+    background-color: #6f1caa;
+    /* deixou o botão para cima de forma "flutuante"*/
+    transform: translateY(-2px);
+}
+
+/*nessa caixa eu fiz: deixei o elemaneto em uma escala*/
+button:active {
+    /*tranformando um elemento em uma escala ENORME*/
+    transform: scale(0.97)
+}
+
+/*mudei a cor dos operadores e da cor da fonte*/
+.operador {
+    /*mudando a cor de alguns botões de operadores*/
+    background-color: rgb(80, 10, 110);
+    /*mudando a cor da fonte*/
+    color: aliceblue;
+}
+
+/*ao clicar nesses operadores ele muda de cor*/
+.operador:hover {
+    /*mudando a cor de quando passar o mouse*/
+    background-color: #511580;
+}
+
+/*para o limpar ele muda de cor e de texto*/
+.botao-limpar {
+    /*mudando a cor de fundo*/
+    background-color: rgb(105, 103, 109);
+    /*mudando a cor da fonte*/
+    color: #cb9fec;
+}
+
+/*no delete ele muda de cor e de fundo*/
+.delete {
+    background-color: #cb9fec;
+    color: #511580;
+}
+
+/*ao clicar ele muda de cor e de fundo*/
+.delete:hover {
+    background-color: #d9adfd;
+    color: #663d86;
+}
+
+/*no botão zero ele adicionou flexibilidade e aumento o tamanho*/
+.botao-zero {
+    flex: 2;
+}
